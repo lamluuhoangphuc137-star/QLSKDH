@@ -1,0 +1,6 @@
+{
+  "name": "Cổng Quản lý Đoàn Thanh niên và Hội Sinh viên Trường Đại học Hải Phòng",
+  "description": "Cổng Quản lý Đoàn Thanh niên và Hội Sinh viên Trường Đại học Hải Phòng với QR Ticket, Check-in trực tiếp, Thống kê từng học kỳ 1-8 và Tính buổi tình nguyện.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
